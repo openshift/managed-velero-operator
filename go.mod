@@ -8,7 +8,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/openshift/api v0.0.0-20230803134339-2d9b46419536 // release-4.13
 	github.com/openshift/cloud-credential-operator v0.0.0-20230605122545-0621fcaf818f // release-4.13
-	github.com/vmware-tanzu/velero v1.11.0
+	github.com/vmware-tanzu/velero v1.18.1
 	google.golang.org/api v0.287.1
 )
 
